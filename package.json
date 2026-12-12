@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-anytospeech",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "AnyToSpeech for n8n: text to speech in 1,000+ voices, multi-speaker dialogue, documents to audio, podcasts, transcription, translation, music and sound effects.",
 	"keywords": [
 		"n8n-community-node-package",
